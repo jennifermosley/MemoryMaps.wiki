@@ -1,0 +1,1 @@
+This is a project description for Memory Maps. This is how we collected the data processed and analyzed here. 
