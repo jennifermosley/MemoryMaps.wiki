@@ -1,0 +1,1 @@
+This is the data dictionary for Memory Maps. This is where you'll learn more about the specific variables/labels in this dataset. 
